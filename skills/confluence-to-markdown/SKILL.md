@@ -23,13 +23,12 @@ and replaced with inline placeholders.
 | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `-o, --output <path>` | Write the Markdown to this path. Resolve a relative path from the current workspace root. If the path is a directory, write `<kebab-case-page-title>.md` inside it. If omitted, write next to the exported JSON file. |
 
-## Prerequisites
+## Dependencies
 
-Stop and notify the user if any prerequisite is unmet:
+Stop and notify the user if any dependency is unavailable:
 
-- [ ] The Atlassian Teamwork Graph CLI, `twg`, is available. To install or set it up, follow
-      <https://teamwork-graph.atlassian.com/cli/AGENTS.md>.
-- [ ] `python3` is available.
+- [ ] The Atlassian Teamwork Graph CLI, `twg`
+- [ ] `python3`
 
 ## Conversion
 
